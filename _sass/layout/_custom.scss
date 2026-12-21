@@ -33,7 +33,7 @@
 }
 
 .pub-title {
-  font-weight: bold;
+  font-weight: normal;
 }
 
 .pub-meta {
@@ -83,7 +83,7 @@
 
 .tl-sub {
   display: block;
-  font-size: 0.85em;
+  font-size: 0.9em;
   color: inherit;
   opacity: 0.72;
   line-height: 1.4;
@@ -222,4 +222,18 @@
   font-size: 0.75em;
   padding: 0.2em 0.6em;
   border-radius: 1em;
+}
+
+/* Bio page: use the full column like the other tabs (the template reserves
+   space on the right for a sidebar this site does not have). */
+.page {
+  @include breakpoint($large) {
+    padding-right: 0;
+  }
+}
+
+/* The base font is smaller than the template's, so keep sidebar text legible. */
+.sidebar p,
+.sidebar li {
+  font-size: 0.85em;
 }
