@@ -1,5 +1,7 @@
 # Gallery photos (files live in images/gallery/), newest first.
 # An entry with "album" shows one tile that opens a slideshow of those photos.
+- file: christmas-2026.jpg
+  caption: Christmas with the Secure Software Engineering group, Paderborn, December 2026
 - file: day1-desk.jpg
   caption: First day as a postdoc, Paderborn, October 2026
   album:
