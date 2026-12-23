@@ -67,6 +67,7 @@ I work at the intersection of software security and AI. My research explores how
 <ul class="timeline">
   <li><span class="tl-date">2027</span> <span>Junior Program Committee, <a href="https://2027.msrconf.org/track/msr-2027-junior-pc">MSR 2027</a> (Mining Software Repositories)</span></li>
   <li><span class="tl-date">2027</span> <span>Artifact Evaluation Committee, <a href="https://www.ndss-symposium.org/ndss2027/submissions/call-for-artifacts/">NDSS 2027</a> (Network and Distributed System Security Symposium)</span></li>
+  <li><span class="tl-date">2026</span> <span>Reviewer, <a href="https://www.sciencedirect.com/journal/journal-of-systems-and-software">Journal of Systems and Software</a> (JSS), Elsevier [<a href="/files/Certificate_JSS_Reviewer_2026.pdf">certificate</a>]</span></li>
 </ul>
 
 **Volunteering**
